@@ -1,0 +1,354 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    width: 1440px;
+    height: 100px;
+    background-color: #E1EDE6;
+    gap: 497px;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 32.5px;
+    margin-bottom: 32.5px;
+}
+
+.logo img{
+    padding-left: 165px;
+    width: 35px;
+    height: 35px;
+}
+
+.logo p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #598D66;
+}
+
+.header-nav{
+    display: flex;
+    margin-top: 38px;
+    margin-right: 165px;
+    margin-bottom: 38px;
+    width: 470px;
+    gap: 60px;
+    align-items: center;
+}
+.List{
+    display: none;
+}
+.header-nav a{
+    text-decoration: none;
+    color: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.btn-тележка{
+    width: 24px;
+    height: 24px;
+    border: transparent;
+    background-color: transparent;
+}
+
+.introduction{
+    display: flex;
+    width: 1440px;
+    height: 620px;
+    gap: 10px;
+    
+}
+
+.introduction img{
+    margin-left: 165px;
+    width: 540px;
+    height: 621px;
+}
+
+.introduction p{
+    margin-right: 165px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+}
+
+.introduction span{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 500;
+    font-size: 60px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0%;
+    color: #598D66;
+}
+
+.introduction h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 500;
+    font-size: 60px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0%;
+    color: black;
+}
+
+.introduction-box{
+    width: 540px;
+    margin-top: 145px;
+}
+
+@media(max-width: 768px){
+    
+    .header{
+    display: flex;
+    justify-content: space-between;
+    width: 768px;
+    height: 100px;
+    background-color: #E1EDE6;
+    gap: 102px;
+    }
+
+    .logo{
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-top: 32.5px;
+        margin-bottom: 32.5px;
+    }
+
+    .logo img{
+        padding-left: 39px;
+    }
+
+    .logo p{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        color: #598D66;
+    }
+
+    .header-nav{
+        display: flex;
+        margin-top: 38px;
+        margin-right: 39px;
+        margin-bottom: 38px;
+        width: 470px;
+        gap: 60px;
+        align-items: center;
+    }
+
+    .header-nav a{
+        text-decoration: none;
+        color: black;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+
+    .btn-тележка{
+        width: 24px;
+        height: 24px;
+        border: transparent;
+        background-color: transparent;
+    }
+
+    .introduction{
+        display: flex;
+        width: 768px;
+        height: 380px;
+        gap: 10px;
+    }
+
+    .introduction-image img{
+        width: 330px;
+        height: 380px;    
+        margin-left: 39px;
+    }
+
+    .introduction-text {
+        width: 330px;
+        height: 108px;
+        margin-left: 30px;
+        margin-top: 20px;
+        margin-right: 39px;
+        margin-bottom: 40px;
+    }
+
+    .introduction-text p{
+        margin-right: 39px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 150%;
+        letter-spacing: 0%;
+    }
+
+    .introduction-title {
+        flex-wrap: wrap;
+        width: 330px;
+        height: 80px;
+        margin-left: 30px;
+        margin-top: 35px;
+        margin-right: 39px;
+    }
+
+    .introduction-title span{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: 500;
+        font-size: 40px;
+        line-height: 110.00000000000001%;
+        letter-spacing: 0%;
+        color: #598D66;
+    }
+
+    .introduction-title h1{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: 500;
+        font-size: 40px;
+        line-height: 110.00000000000001%;
+        letter-spacing: 0%;
+        color: black;
+    }
+
+    .introduction-box{
+        margin-top: 35px;
+        width: 330px;
+    }
+}
+/* mobile */
+@media(max-width: 320px) {    
+    
+    .header{
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    height: 130px;
+    background-color: white;
+    align-content: start;
+    padding: 0%;
+    justify-content: start;
+    gap: 0px;/*УРАААА!*/
+    align-items: center;
+    }
+
+    .logo{
+        align-items: center;
+        gap: 8px;
+        margin: 0px;
+        height: 65px;
+        padding: 0%;
+    }
+
+    .logo img{
+        padding: 0px;
+    }
+
+    .logo p{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: 700;
+        font-size: 20px;
+        margin: 0px;
+        letter-spacing: 0%;
+        color: #598D66;
+        padding: 0%;
+    }
+
+    .header-nav{
+        display: flex;
+        margin: 0px;
+        padding: 0%;
+        width: 320px;
+        height: 65px;
+        gap: 0px;
+        align-items: center;
+        background-color: #E1EDE6;
+        justify-content: space-between;
+    }
+    
+    .List{
+        display: block;
+        margin: 10px;
+    }
+
+    .header-nav a{
+        display: none;
+    }
+
+    .btn-тележка{
+        width: 24px;
+        height: 24px;
+        border: transparent;
+        background-color: transparent;
+        margin-right: 30px;
+    }
+
+    .introduction{
+        display: flex;
+        width: 290px;
+        height: 233px;
+        gap: 0px;
+    }
+
+    .introduction-image img{
+        width: 330px;
+        height: 380px;    
+        margin-left: 0px;
+        display: none;
+    }
+
+    .introduction-text {
+        width: 330px;
+        height: 108px;
+        margin: 0px;
+        padding-top: 20px;
+    }
+
+    .introduction-text p{
+        margin-right: 39px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 150%;
+        letter-spacing: 0%;
+    }
+    
+    hr{
+        display: none;
+    }
+
+    .introduction-title {
+        flex-wrap: wrap;
+        width: 285px;
+        height: 60px;
+        margin-left: 0px;
+        margin-top: 0px;
+        margin-right: 0px;
+    }
+
+    .introduction-title span{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: 500;
+        font-size: 40px;
+        line-height: 110.00000000000001%;
+        letter-spacing: 0%;
+        color: #598D66;
+    }
+
+    .introduction-title h1{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: 500;
+        font-size: 40px;
+        line-height: 110.00000000000001%;
+        letter-spacing: 0%;
+        color: black;
+    }
+
+    .introduction-box{
+        margin-top: 35px;
+        width: 290px;
+    }
+}
